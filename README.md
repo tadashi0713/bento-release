@@ -4,9 +4,15 @@ GmailやSlack、NotionなどのWebアプリをサイドバーに整理して、�
 
 **メモリ消費とパフォーマンスを最優先に設計**しています。AppKit + WKWebViewによる完全ネイティブ実装で、使っていないアプリは自動でスリープしてメモリを解放します。
 
-## ダウンロード
+## インストール
 
-[**最新版をダウンロード (DMG)**](https://github.com/tadashi0713/bento-release/releases/latest)
+Homebrew:
+
+```bash
+brew install --cask tadashi0713/tap/bento
+```
+
+または [**最新版をダウンロード (DMG)**](https://github.com/tadashi0713/bento-release/releases/latest) して、Applications にドラッグしてください。
 
 - 対応: macOS 14 Sonoma以降(Apple Silicon / Intel両対応のユニバーサルバイナリ)
 - Apple公証済み — ダウンロード後そのまま開けます
